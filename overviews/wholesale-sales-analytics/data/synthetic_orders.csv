@@ -1,0 +1,7 @@
+order_id,order_date,account_name,rep_name,product_name,gross_revenue,order_status,issue_flag
+ORD-1001,2026-04-02,Harbor Market,Jordan Lee,Citrus Cloud Pack,1840.00,completed,
+ORD-1002,2026-04-03,North Ridge Shop,Casey Morgan,Sunset Sample Box,920.00,completed,
+ORD-1003,2026-04-05,Lakeside Retail,Avery Chen,Citrus Cloud Pack,2110.00,completed,
+ORD-1004,2026-04-08,Harbor Market,Jordan Lee,Midnight Mint Pack,1375.00,canceled,canceled_order
+ORD-1005,2026-04-12,Summit Corner,,Citrus Cloud Pack,760.00,completed,missing_rep
+ORD-1006,2026-04-14,Willow Ave Store,Casey Morgan,Seasonal Display Kit,2450.00,completed,

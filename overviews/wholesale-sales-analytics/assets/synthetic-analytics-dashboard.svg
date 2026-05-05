@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic analytics dashboard</title>
+  <desc id="desc">A fake wholesale sales analytics dashboard.</desc>
+  <rect width="1200" height="720" fill="#f8fafc"/>
+  <rect x="55" y="45" width="1090" height="630" rx="22" fill="#ffffff" stroke="#d7dde5"/>
+  <text x="95" y="105" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">Wholesale Sales Analytics</text>
+  <text x="95" y="138" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="16">Synthetic dataset · April 2026</text>
+  <rect x="95" y="185" width="240" height="110" rx="14" fill="#eff6ff"/>
+  <text x="120" y="228" fill="#1d4ed8" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Completed revenue</text>
+  <text x="120" y="270" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">$18.4K</text>
+  <rect x="375" y="185" width="240" height="110" rx="14" fill="#ecfdf5"/>
+  <text x="400" y="228" fill="#047857" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Orders reviewed</text>
+  <text x="400" y="270" fill="#065f46" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">42</text>
+  <rect x="655" y="185" width="240" height="110" rx="14" fill="#fff7ed"/>
+  <text x="680" y="228" fill="#9a3412" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Warnings</text>
+  <text x="680" y="270" fill="#7c2d12" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">4</text>
+  <rect x="95" y="350" width="1000" height="240" rx="14" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="130" y="400" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Revenue by fake rep</text>
+  <rect x="130" y="445" width="520" height="24" fill="#2563eb"/>
+  <text x="675" y="465" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="17">Jordan Lee</text>
+  <rect x="130" y="495" width="380" height="24" fill="#0f766e"/>
+  <text x="535" y="515" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="17">Casey Morgan</text>
+  <rect x="130" y="545" width="300" height="24" fill="#f59e0b"/>
+  <text x="455" y="565" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="17">Avery Chen</text>
+</svg>
