@@ -4,6 +4,8 @@ This repository collects redacted technical overviews for several business-opera
 
 It does not contain production source code, credentials, private screenshots, customer data, raw exports, internal business records, or live operational files.
 
+![Business operations overview gallery](assets/business-ops-overview-gallery.svg)
+
 ## Overviews
 
 | Overview | Focus | Materials |
@@ -24,3 +26,6 @@ It does not contain production source code, credentials, private screenshots, cu
 
 All examples are synthetic. Any names, accounts, products, dates, revenue, orders, or documents in this repo are placeholders.
 
+## Visual Materials
+
+See [Visual Materials](docs/VISUAL_MATERIALS.md) for the public-safe diagram and screenshot boundary used across these overviews.
